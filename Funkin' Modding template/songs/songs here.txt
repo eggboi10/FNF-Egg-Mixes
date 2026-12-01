@@ -1,0 +1,2 @@
+Folder called your song [SONG]
+                           |---> Inst.ogg, Voices-player.ogg, Voices-opponent.ogg(, Inst-variant.ogg (variant -> pico/erect), Voices-player-variant.ogg, Voices-opponent-variant.ogg)
