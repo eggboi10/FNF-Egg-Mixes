@@ -1,14 +1,14 @@
 {
-    "title": "Mod Name here",
-    "description": "Your mod description",
+    "title": "Friday Night Funkin': Egg Mixes",
+    "description": "Just FNF mixes of my character",
     "contributors": [
     {
-      "name": "Your Name",
-      "role": "Your Role"
+      "name": "egg_boi10",
+      "role": "The guy you see in the mixes, and the director"
     },
     {
-      "name": "maybe some other name idk",
-      "role": "Role"
+      "name": "Studio4",
+      "role": "The people who actually made this mod a thing"
     }
   ],
     "api_version": "0.8.6",
